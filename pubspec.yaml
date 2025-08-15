@@ -1,0 +1,46 @@
+name: movie_catalog
+description: A new Flutter project.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  provider: ^6.0.5 # For MVVM state management
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+# The following section is for adding assets to your application.
+flutter:
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  #assets:
+    #- assets/images/
+  assets:
+      - assets/images/
+    # This line tells Flutter to include all files in the assets/images/ directory
+    # If you have a general folder you want to include, you can use:
+    # - assets/images/
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  fonts:
+    - family: Plus Jakarta Sans # This name must match what you use in your Dart code
+      fonts:
+        - asset: assets/fonts/PlusJakartaSans-Regular.ttf
+        - asset: assets/fonts/PlusJakartaSans-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/PlusJakartaSans-Bold.ttf
+          weight: 700
