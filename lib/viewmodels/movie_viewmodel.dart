@@ -1,3 +1,4 @@
+// lib/viewmodels/movie_viewmodel.dart
 import 'package:flutter/material.dart';
 import 'package:movie_catalog/models/movie.dart'; // Import the Movie model
 
@@ -35,17 +36,17 @@ class MovieViewModel extends ChangeNotifier {
   void _loadMovies() {
     // Note: Place your actual image assets in assets/images/ in your project
     _featuredMovies = [
-      Movie(title: 'The Silent Echo', imageUrl: 'assets/images/movie_poster_1.png', isFeatured: true),
-      Movie(title: 'Crimson Tide', imageUrl: 'assets/images/movie_poster_2.png', isFeatured: true),
-      Movie(title: 'Whispers of the Past', imageUrl: 'assets/images/movie_poster_3.png', isFeatured: true),
-      Movie(title: 'Starlight Serenade', imageUrl: 'assets/images/movie_poster_4.png', isFeatured: true),
-      Movie(title: 'Shadows of Tomorrow', imageUrl: 'assets/images/movie_poster_5.png', isFeatured: true),
+      Movie(title: 'The Silent Echo', imageUrl: 'assets/images/fa3280fbeebaf9e33c6d9eb922425c06d9b06f18.png', isFeatured: true),
+      Movie(title: 'Crimson Tide', imageUrl: 'assets/images/e481029fbbe5078cbfd00ebbc43e5e202e8e288f.png', isFeatured: true),
+      Movie(title: 'Whispers of the Past', imageUrl: 'assets/images/e16a620e67d251efd21a3720534df7fc6b1875e2.png', isFeatured: true),
+      Movie(title: 'Starlight Serenade', imageUrl: 'assets/images/8a3eb1f9df59b0e9685125777a525af22bf3b5d9.png', isFeatured: true),
+      Movie(title: 'Shadows of Tomorrow', imageUrl: 'assets/images/2854e146942338543a3a429328e33c0b7db61657.png', isFeatured: true),
     ];
 
     _allMovies = [
       Movie(
         title: 'The Silent Echo',
-        imageUrl: 'assets/images/movie_poster_1.png',
+        imageUrl: 'assets/images/fa3280fbeebaf9e33c6d9eb922425c06d9b06f18.png',
         year: 2022,
         rating: 7.8,
         releaseDate: '2022-07-15',
@@ -53,7 +54,7 @@ class MovieViewModel extends ChangeNotifier {
       ),
       Movie(
         title: 'Crimson Dawn',
-        imageUrl: 'assets/images/movie_poster_2.png',
+        imageUrl: 'assets/images/e481029fbbe5078cbfd00ebbc43e5e202e8e288f.png',
         year: 2021,
         rating: 8.2,
         releaseDate: '2021-08-20',
@@ -61,7 +62,7 @@ class MovieViewModel extends ChangeNotifier {
       ),
       Movie(
         title: 'Whispers of Time',
-        imageUrl: 'assets/images/movie_poster_3.png',
+        imageUrl: 'assets/images/df2391c9242cc324a5b70bbdf9f453a05100abff.png',
         year: 2020,
         rating: 7.5,
         releaseDate: '2020-03-10',
@@ -69,7 +70,7 @@ class MovieViewModel extends ChangeNotifier {
       ),
       Movie(
         title: 'Starlight Sonata',
-        imageUrl: 'assets/images/movie_poster_4.png',
+        imageUrl: 'assets/images/8a3eb1f9df59b0e9685125777a525af22bf3b5d9.png',
         year: 2019,
         rating: 8.0,
         releaseDate: '2019-11-01',
@@ -77,7 +78,7 @@ class MovieViewModel extends ChangeNotifier {
       ),
       Movie(
         title: 'Shadows of the Future',
-        imageUrl: 'assets/images/movie_poster_5.png',
+        imageUrl: 'assets/images/da5c0eed0ba0306c68637e82cf80d82c12fd43e6 (1).png',
         year: 2018,
         rating: 7.2,
         releaseDate: '2018-06-25',
@@ -85,7 +86,7 @@ class MovieViewModel extends ChangeNotifier {
       ),
       Movie(
         title: 'Eternal Flame',
-        imageUrl: 'assets/images/movie_poster_6.png',
+        imageUrl: 'assets/images/a690b8a2830a5e85cd6c4655b3b09e3cba944da0.png',
         year: 2017,
         rating: 7.9,
         releaseDate: '2017-02-14',
@@ -93,7 +94,7 @@ class MovieViewModel extends ChangeNotifier {
       ),
       Movie(
         title: 'Lost Paradise',
-        imageUrl: 'assets/images/movie_poster_7.png',
+        imageUrl: 'assets/images/2126a2bf74f2e2d03f68e1ec775fb6987cf06496.png',
         year: 2016,
         rating: 8.1,
         releaseDate: '2016-09-01',
@@ -101,7 +102,7 @@ class MovieViewModel extends ChangeNotifier {
       ),
       Movie(
         title: 'Lost Horizon',
-        imageUrl: 'assets/images/movie_poster_8.png',
+        imageUrl: 'assets/images/69857953700bd3adb74bdc0ba2ee9b9f9be75a01.png',
         year: 2015,
         rating: 7.6,
         releaseDate: '2015-04-12',
@@ -109,7 +110,7 @@ class MovieViewModel extends ChangeNotifier {
       ),
       Movie(
         title: 'Midnight Rendezvous',
-        imageUrl: 'assets/images/movie_poster_9.png',
+        imageUrl: 'assets/images/81363255f4d3bc414974a811037b9d54bc227c58.png',
         year: 2014,
         rating: 7.4,
         releaseDate: '2014-10-31',
@@ -117,7 +118,7 @@ class MovieViewModel extends ChangeNotifier {
       ),
       Movie(
         title: 'Echoes of Silence',
-        imageUrl: 'assets/images/movie_poster_10.png',
+        imageUrl: 'assets/images/8310b23d8baf0e01d8bc29f8cba7792987c54da4.png',
         year: 2013,
         rating: 7.7,
         releaseDate: '2013-01-01',
@@ -159,5 +160,10 @@ class MovieViewModel extends ChangeNotifier {
   void removeMovieFromWatchlist(Movie movie) {
     _watchlistMovies.remove(movie);
     notifyListeners();
+  }
+
+  // Check if movie is in watchlist
+  bool isMovieInWatchlist(Movie movie) {
+    return _watchlistMovies.contains(movie);
   }
 }

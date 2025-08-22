@@ -1,4 +1,3 @@
-import 'package:flutter/material.dart';
 
 class Movie {
   final String title;
@@ -18,4 +17,16 @@ class Movie {
     this.releaseDate, // Make optional
     this.description, // Make optional
   });
+
+  // Override equality and hashCode for proper comparison in lists (e.g., watchlist)
+  @override
+  bool operator ==(Object other) =>
+      identical(this, other) ||
+          other is Movie &&
+              runtimeType == other.runtimeType &&
+              title == other.title &&
+              imageUrl == other.imageUrl;
+
+  @override
+  int get hashCode => title.hashCode ^ imageUrl.hashCode;
 }
